@@ -10,7 +10,7 @@ export async function POST(request: Request) {
     const { messages } = await request.json();
 
     const completion = await openai.chat.completions.create({
-      model: 'gpt-4o-mini-2024-07-18',
+      model: 'ft:gpt-4o-mini-2024-07-18:personal:optismistic-agent-training:DDdOnRfw',
       messages,
       stream: false,
     });
