@@ -50,7 +50,7 @@ src/
 
 ---
 
-## 🚀 Deployment
+## 🚀 To Deploy:
 - Push to GitHub
 - Connect to Vercel
 - Add environment variables in Vercel
