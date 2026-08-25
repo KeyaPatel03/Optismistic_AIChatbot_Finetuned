@@ -56,9 +56,4 @@ src/
 - Add environment variables in Vercel
 - Deploy and share your bot!
 
----
 
-## 📜 License
-MIT License – Feel free to use and adapt this template for your projects or experiments!
-
-Created with 💙 by Halim Madi (www.halimmadi.com) for students, builders, and creative technologists.
